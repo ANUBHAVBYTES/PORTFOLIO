@@ -1,0 +1,411 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anubhav Tiwari | ANUBHAVBYTES</title>
+
+<meta name="description" content="Official portfolio of Anubhav Tiwari - Aspiring Software Developer and Tech Enthusiast.">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #080b14;
+    color: #fff;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(8,11,20,.92);
+    backdrop-filter: blur(15px);
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    color: #9b87ff;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #9b87ff;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 120px 20px 60px;
+    background:
+    radial-gradient(ellipse at top, #29204f, transparent 60%),
+    #080b14;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.profile {
+    width: 125px;
+    height: 125px;
+    margin: auto;
+    border-radius: 50%;
+    border: 3px solid #9b87ff;
+    background: #17172d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 42px;
+    font-weight: bold;
+    color: #b7a9ff;
+    box-shadow: 0 0 35px #7657ff55;
+}
+
+.tag {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 9px 18px;
+    border: 1px solid #7860e9;
+    border-radius: 30px;
+    color: #c6baff;
+}
+
+h1 {
+    font-size: clamp(40px, 7vw, 72px);
+    margin: 22px 0;
+}
+
+h1 span, .heading span {
+    color: #a18aff;
+}
+
+.hero p {
+    color: #b7b9ca;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.buttons {
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    margin: 7px;
+    border-radius: 8px;
+    text-decoration: none;
+    background: #8768ef;
+    color: white;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #6743d6;
+    transform: translateY(-4px);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid #8768ef;
+}
+
+section {
+    padding: 90px 8%;
+}
+
+.heading {
+    font-size: 38px;
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.about {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    color: #b7b9ca;
+    font-size: 17px;
+    line-height: 2;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: #12182a;
+    border: 1px solid #262d46;
+    padding: 28px;
+    border-radius: 14px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #987eff;
+}
+
+.card h3 {
+    color: #b7a5ff;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #aeb3c5;
+    line-height: 1.7;
+}
+
+.social {
+    text-align: center;
+    background: #111629;
+}
+
+.social p {
+    color: #b7b9ca;
+    margin: 15px 0;
+}
+
+.social-link {
+    color: #b5a3ff;
+    text-decoration: none;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    color: #b7b9ca;
+}
+
+footer {
+    padding: 28px;
+    text-align: center;
+    color: #9298aa;
+    border-top: 1px solid #252b40;
+    line-height: 2;
+}
+
+@media(max-width: 700px) {
+    header {
+        padding: 16px 4%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 12px;
+    }
+
+    section {
+        padding: 75px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ANUBHAVBYTES.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+    <div class="hero-content">
+
+        <div class="profile">AT</div>
+
+        <span class="tag">Aspiring Software Developer</span>
+
+        <h1>Hi, I'm <span>Anubhav Tiwari</span></h1>
+
+        <p>
+            Welcome to my digital world.
+            I'm passionate about technology, programming,
+            artificial intelligence and web development.
+            I believe in learning, building and growing every day.
+        </p>
+
+        <div class="buttons">
+            <a href="#projects" class="btn">Explore Projects</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+    <h2 class="heading">About <span>Me</span></h2>
+
+    <div class="about">
+        <p>
+            Hello! I'm <strong>Anubhav Tiwari</strong>,
+            the creator behind <strong>ANUBHAVBYTES</strong>.
+
+            I'm an aspiring software developer and technology enthusiast
+            interested in coding, computer science, AI and innovation.
+
+            My mission is to develop my technical knowledge,
+            build meaningful projects and become a skilled software developer.
+        </p>
+    </div>
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+    <h2 class="heading">My <span>Skills</span></h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🌐 HTML5</h3>
+            <p>Creating structured and meaningful websites.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎨 CSS3</h3>
+            <p>Designing modern and responsive interfaces.</p>
+        </div>
+
+        <div class="card">
+            <h3>⚡ JavaScript</h3>
+            <p>Learning interactive web development.</p>
+        </div>
+
+        <div class="card">
+            <h3>🐍 Python</h3>
+            <p>Exploring programming and logical thinking.</p>
+        </div>
+
+        <div class="card">
+            <h3>🤖 Artificial Intelligence</h3>
+            <p>Exploring AI tools and intelligent applications.</p>
+        </div>
+
+        <div class="card">
+            <h3>💻 Computer Science</h3>
+            <p>Building knowledge of software and technology.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+    <h2 class="heading">My <span>Projects</span></h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🤖 NEXVORA AI</h3>
+            <p>
+                An AI chatbot project focused on exploring
+                modern artificial intelligence.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🌐 Personal Portfolio</h3>
+            <p>
+                My personal developer website to showcase
+                my skills and learning journey.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>💡 Web Experiments</h3>
+            <p>
+                Exploring creative ideas through
+                HTML, CSS and JavaScript.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- SOCIAL MEDIA -->
+
+<section class="social">
+    <h2 class="heading">Find Me <span>Online</span></h2>
+
+    <p>Follow my technology and coding journey.</p>
+
+    <a class="btn"
+       href="https://www.instagram.com/anubhavbytes/"
+       target="_blank"
+       rel="noopener noreferrer">
+       Instagram @ANUBHAVBYTES
+    </a>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+    <h2 class="heading">Let's <span>Connect</span></h2>
+
+    <p>Have an interesting idea? Let's build something amazing.</p>
+
+    <a href="mailto:ht688065@gmail.com" class="btn">
+        Send Me an Email
+    </a>
+  <a href="www.instagram.com/anubhavbytes" class="btn"> 
+    DM me on Instagram 
+  </a> 
+</section>
+
+<footer>
+    <p>© 2026 Anubhav Tiwari | ANUBHAVBYTES</p>
+    <p>Designed & Developed by Anubhav Tiwari.</p>
+</footer>
+
+</body>
+</html>
